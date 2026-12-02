@@ -6,7 +6,7 @@
             "owner": "sw",
             "stats": {
                 "bggId": "204734",
-                "rating": "6.50",
+                "rating": "6.51",
                 "weight": "1.00",
                 "minPlayers": 2,
                 "maxPlayers": 99,
@@ -14,7 +14,7 @@
                 "maxPlaytime": 30,
                 "bestWith": "6",
                 "recommendedWith": "3–15",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -31,7 +31,7 @@
                 "maxPlaytime": 10,
                 "bestWith": "4",
                 "recommendedWith": "3–8",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -47,8 +47,8 @@
                 "minPlaytime": 20,
                 "maxPlaytime": 20,
                 "bestWith": "5–7",
-                "recommendedWith": "4–7",
-                "updatedAt": "2026-11-01"
+                "recommendedWith": "3–7",
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -65,7 +65,7 @@
                 "maxPlaytime": 30,
                 "bestWith": "4–6",
                 "recommendedWith": "3–8",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -82,7 +82,7 @@
                 "maxPlaytime": 90,
                 "bestWith": "6–8",
                 "recommendedWith": "4–8+",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -91,7 +91,7 @@
             "owner": "sw",
             "stats": {
                 "bggId": "403151",
-                "rating": "6.11",
+                "rating": "6.03",
                 "weight": "1.00",
                 "minPlayers": 3,
                 "maxPlayers": 6,
@@ -99,7 +99,7 @@
                 "maxPlaytime": 15,
                 "bestWith": "N/A",
                 "recommendedWith": "N/A",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -116,7 +116,7 @@
                 "maxPlaytime": 20,
                 "bestWith": "6",
                 "recommendedWith": "5–8",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -131,9 +131,9 @@
                 "maxPlayers": 7,
                 "minPlaytime": 15,
                 "maxPlaytime": 15,
-                "bestWith": "5–7",
+                "bestWith": "5–6",
                 "recommendedWith": "3–7+",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -150,7 +150,7 @@
                 "maxPlaytime": 15,
                 "bestWith": "N/A",
                 "recommendedWith": "N/A",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -159,7 +159,7 @@
             "owner": "sw",
             "stats": {
                 "bggId": "367344",
-                "rating": "6.87",
+                "rating": "6.86",
                 "weight": "1.00",
                 "minPlayers": 2,
                 "maxPlayers": 6,
@@ -167,7 +167,7 @@
                 "maxPlaytime": 20,
                 "bestWith": "4",
                 "recommendedWith": "3–6",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -184,7 +184,7 @@
                 "maxPlaytime": 15,
                 "bestWith": "6",
                 "recommendedWith": "3–6, 8",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -201,7 +201,7 @@
                 "maxPlaytime": 30,
                 "bestWith": "5–6",
                 "recommendedWith": "3–6",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -218,7 +218,7 @@
                 "maxPlaytime": 30,
                 "bestWith": "5–6",
                 "recommendedWith": "4–8",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -235,7 +235,7 @@
                 "maxPlaytime": 15,
                 "bestWith": "6, 8",
                 "recommendedWith": "4–8+",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -252,7 +252,7 @@
                 "maxPlaytime": 10,
                 "bestWith": "6–8",
                 "recommendedWith": "4–10",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -261,15 +261,15 @@
             "owner": "sw",
             "stats": {
                 "bggId": "463783",
-                "rating": "7.45",
-                "weight": "1.15",
+                "rating": "7.47",
+                "weight": "1.14",
                 "minPlayers": 2,
                 "maxPlayers": 6,
                 "minPlaytime": 40,
                 "maxPlaytime": 40,
                 "bestWith": "5–6",
                 "recommendedWith": "3–6",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -286,7 +286,7 @@
                 "maxPlaytime": 30,
                 "bestWith": "6",
                 "recommendedWith": "4–6",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -295,7 +295,7 @@
             "owner": "sw",
             "stats": {
                 "bggId": "263918",
-                "rating": "7.55",
+                "rating": "7.54",
                 "weight": "1.89",
                 "minPlayers": 1,
                 "maxPlayers": 100,
@@ -303,7 +303,7 @@
                 "maxPlaytime": 45,
                 "bestWith": "3–4",
                 "recommendedWith": "1–8",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -320,7 +320,7 @@
                 "maxPlaytime": 20,
                 "bestWith": "2",
                 "recommendedWith": "2",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -337,7 +337,7 @@
                 "maxPlaytime": 20,
                 "bestWith": "2",
                 "recommendedWith": "2",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -354,7 +354,7 @@
                 "maxPlaytime": 20,
                 "bestWith": "3",
                 "recommendedWith": "2–5",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -364,14 +364,14 @@
             "stats": {
                 "bggId": "199792",
                 "rating": "7.97",
-                "weight": "2.83",
+                "weight": "2.84",
                 "minPlayers": 1,
                 "maxPlayers": 4,
                 "minPlaytime": 40,
                 "maxPlaytime": 80,
                 "bestWith": "3",
                 "recommendedWith": "1–4",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -388,7 +388,7 @@
                 "maxPlaytime": 45,
                 "bestWith": "2–3",
                 "recommendedWith": "1–4",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -405,7 +405,7 @@
                 "maxPlaytime": 75,
                 "bestWith": "2–3",
                 "recommendedWith": "1–4",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -422,7 +422,7 @@
                 "maxPlaytime": 90,
                 "bestWith": "3",
                 "recommendedWith": "2–4",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -432,14 +432,14 @@
             "stats": {
                 "bggId": "246192",
                 "rating": "7.36",
-                "weight": "2.06",
+                "weight": "2.08",
                 "minPlayers": 2,
                 "maxPlayers": 4,
                 "minPlaytime": 40,
                 "maxPlaytime": 50,
                 "bestWith": "3",
                 "recommendedWith": "2–4",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -456,7 +456,7 @@
                 "maxPlaytime": 120,
                 "bestWith": "2",
                 "recommendedWith": "1–4",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -465,7 +465,7 @@
             "owner": "sw",
             "stats": {
                 "bggId": "316412",
-                "rating": "7.69",
+                "rating": "7.68",
                 "weight": "2.79",
                 "minPlayers": 1,
                 "maxPlayers": 4,
@@ -473,7 +473,7 @@
                 "maxPlaytime": 60,
                 "bestWith": "2",
                 "recommendedWith": "1–4",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -490,7 +490,7 @@
                 "maxPlaytime": 150,
                 "bestWith": "2",
                 "recommendedWith": "1–3",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -507,7 +507,7 @@
                 "maxPlaytime": 120,
                 "bestWith": "3–4",
                 "recommendedWith": "2–4",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -517,14 +517,14 @@
             "stats": {
                 "bggId": "397598",
                 "rating": "8.70",
-                "weight": "3.53",
+                "weight": "3.54",
                 "minPlayers": 1,
                 "maxPlayers": 6,
                 "minPlaytime": 60,
                 "maxPlaytime": 120,
                 "bestWith": "4",
                 "recommendedWith": "1–4, 6",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -534,14 +534,14 @@
             "stats": {
                 "bggId": "235944",
                 "rating": "6.46",
-                "weight": "1.24",
+                "weight": "1.23",
                 "minPlayers": 3,
                 "maxPlayers": 5,
                 "minPlaytime": 20,
                 "maxPlaytime": 25,
                 "bestWith": "4–5",
                 "recommendedWith": "3–5",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -558,7 +558,7 @@
                 "maxPlaytime": 20,
                 "bestWith": "5–7",
                 "recommendedWith": "3–7",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -575,7 +575,7 @@
                 "maxPlaytime": 45,
                 "bestWith": "5–6",
                 "recommendedWith": "3–8",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -592,7 +592,7 @@
                 "maxPlaytime": 20,
                 "bestWith": "4",
                 "recommendedWith": "3–5",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -601,15 +601,15 @@
             "owner": "sw",
             "stats": {
                 "bggId": "391761",
-                "rating": "6.82",
-                "weight": "1.50",
+                "rating": "6.83",
+                "weight": "1.40",
                 "minPlayers": 2,
                 "maxPlayers": 4,
                 "minPlaytime": 15,
                 "maxPlaytime": 30,
                 "bestWith": "2, 4",
                 "recommendedWith": "2–4",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -626,7 +626,7 @@
                 "maxPlaytime": 20,
                 "bestWith": "5",
                 "recommendedWith": "3–5",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -643,7 +643,7 @@
                 "maxPlaytime": 45,
                 "bestWith": "4",
                 "recommendedWith": "2–4",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -660,7 +660,7 @@
                 "maxPlaytime": 20,
                 "bestWith": "3",
                 "recommendedWith": "3–6",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -669,7 +669,7 @@
             "owner": "sw",
             "stats": {
                 "bggId": "373106",
-                "rating": "8.11",
+                "rating": "8.10",
                 "weight": "2.04",
                 "minPlayers": 2,
                 "maxPlayers": 2,
@@ -677,7 +677,7 @@
                 "maxPlaytime": 20,
                 "bestWith": "2",
                 "recommendedWith": "2",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -686,7 +686,7 @@
             "owner": "sw",
             "stats": {
                 "bggId": "410201",
-                "rating": "7.94",
+                "rating": "7.93",
                 "weight": "2.83",
                 "minPlayers": 1,
                 "maxPlayers": 5,
@@ -694,7 +694,7 @@
                 "maxPlaytime": 90,
                 "bestWith": "3",
                 "recommendedWith": "1–4",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -711,7 +711,7 @@
                 "maxPlaytime": 70,
                 "bestWith": "3",
                 "recommendedWith": "1–4",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -728,7 +728,7 @@
                 "maxPlaytime": 30,
                 "bestWith": "4–5",
                 "recommendedWith": "3–5",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -745,7 +745,7 @@
                 "maxPlaytime": 30,
                 "bestWith": "4–5",
                 "recommendedWith": "3–7",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -761,7 +761,7 @@
                 "maxPlaytime": 30,
                 "bestWith": "3–4",
                 "recommendedWith": "1–5",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -777,7 +777,7 @@
                 "maxPlaytime": 40,
                 "bestWith": "7",
                 "recommendedWith": "5–7",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -793,7 +793,7 @@
                 "maxPlaytime": 25,
                 "bestWith": "4",
                 "recommendedWith": "2–5",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -809,7 +809,7 @@
                 "maxPlaytime": 25,
                 "bestWith": "4–5",
                 "recommendedWith": "3–6",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -825,7 +825,7 @@
                 "maxPlaytime": 60,
                 "bestWith": "6–7",
                 "recommendedWith": "5–8",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -841,7 +841,7 @@
                 "maxPlaytime": 120,
                 "bestWith": "4",
                 "recommendedWith": "3–4",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -858,7 +858,7 @@
                 "maxPlaytime": 15,
                 "bestWith": "5",
                 "recommendedWith": "3–6",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         },
         {
@@ -867,7 +867,7 @@
             "owner": "sw",
             "stats": {
                 "bggId": "467434",
-                "rating": "6.47",
+                "rating": "6.59",
                 "weight": "2.00",
                 "minPlayers": 3,
                 "maxPlayers": 6,
@@ -875,7 +875,7 @@
                 "maxPlaytime": 15,
                 "bestWith": "N/A",
                 "recommendedWith": "N/A",
-                "updatedAt": "2026-11-01"
+                "updatedAt": "2026-12-02"
             }
         }
     ]
